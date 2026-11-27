@@ -1,9 +1,10 @@
 # pulse-charts
 
 Data-driven animated chart cards. Give it a small JSON or CSV spec, get back a
-seamless-looping animated GIF and MP4: white rounded chart cards on a black
-background, each chart traced by a glowing dot, staggered across cards. Built
-for social posts (LinkedIn autoplay friendly) and quick project visuals.
+seamless-looping animated GIF and MP4: dark chart cards on a black background,
+each chart traced by a red glowing dot with a short trail, staggered across
+cards. Built for social posts (LinkedIn autoplay friendly) and quick project
+visuals.
 
 **Sample output** (generated from `examples/sample.json` - synthetic demo data):
 
