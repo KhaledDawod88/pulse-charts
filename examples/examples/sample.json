@@ -1,0 +1,45 @@
+{
+  "title": "Project Charts Overview",
+  "subtitle": "What Do You Need To Track?",
+  "byline": "Khaled Dawod",
+  "note": "Synthetic sample data generated for demonstration only.",
+  "width": 800,
+  "fps": 20,
+  "seconds": 12,
+  "sections": [
+    {"name": "Schedule", "cards": [
+      {"title": "Gantt Chart", "caption": "Tasks with durations", "type": "gantt",
+       "series": [[0, 6], [2, 8], [1, 5], [5, 9]]},
+      {"title": "Network Diagram", "caption": "Task dependencies", "type": "network"},
+      {"title": "Milestone Chart", "caption": "Key dates only", "type": "milestone",
+       "series": [[1, "Q1"], [2, "Q2"], [3, "Q3"], [4, "Q4"]]},
+      {"title": "Timeline Roadmap", "caption": "Themes across quarters", "type": "roadmap",
+       "series": [[0, 2.5], [1, 3.5], [1.5, 4]]}
+    ]},
+    {"name": "Progress", "cards": [
+      {"title": "Burndown Chart", "caption": "Fixed scope", "type": "burndown",
+       "series": [40, 33, 29, 21, 17, 8, 2]},
+      {"title": "Burnup Chart", "caption": "Scope keeps changing", "type": "burnup",
+       "series": [0, 7, 11, 18, 24, 31, 38]},
+      {"title": "EVM S-Curve", "caption": "Plan vs earned", "type": "scurve", "series": []}
+    ]},
+    {"name": "Flow", "cards": [
+      {"title": "Kanban Board", "caption": "Current status", "type": "kanban",
+       "series": [4, 2, 3]},
+      {"title": "Cumulative Flow", "caption": "Bottlenecks over time", "type": "cumflow",
+       "series": [[2, 4, 7, 10], [2, 3, 4, 5], [1, 2, 2, 3]]},
+      {"title": "Cycle-Time Scatterplot", "caption": "Per-item cycle time", "type": "scatter",
+       "series": [[1, 3], [2, 5], [3, 2], [4, 7], [5, 4], [6, 9], [7, 5], [8, 11], [9, 6], [10, 8]]},
+      {"title": "Control Chart", "caption": "Process stability", "type": "control",
+       "series": [5, 7, 6, 8, 5, 9, 6, 7, 12, 6, 8, 5]}
+    ]},
+    {"name": "People & Risk", "cards": [
+      {"title": "RACI Matrix", "caption": "Who does what", "type": "raci"},
+      {"title": "Resource Histogram", "caption": "Workload over time", "type": "histogram",
+       "series": [3, 5, 7, 6, 8, 5], "capacity": 6.5},
+      {"title": "Risk Heat Map", "caption": "Likelihood x impact", "type": "heatmap",
+       "risks": [[2, 2], [1, 1], [0, 2]]},
+      {"title": "Power-Interest Grid", "caption": "Influence & interest", "type": "pigrid"}
+    ]}
+  ]
+}
